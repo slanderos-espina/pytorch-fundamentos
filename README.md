@@ -1,0 +1,2 @@
+Dia 1
+Bloque 4:  los datos son manzanas censales, y las manzanas vecinas se parecen entre sí (autocorrelación espacial). Una división aleatoria deja vecinos casi idénticos en train y test, así que la métrica sale algo optimista. Es una fuga espacial. 
